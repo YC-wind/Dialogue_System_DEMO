@@ -1,3 +1,5 @@
+
+
 # Dialogue System
 
 简单的对话系统 demo-_-
@@ -31,7 +33,7 @@ NLP方向的一些实用建议：
 ![Image text](./images/lh-1.png)
 
 
-对话系统系统大致分为以下几块
+对话系统大致分为以下几块
 ![Image text](./images/ds.jpg)
 
 
@@ -61,7 +63,7 @@ NLP方向的一些实用建议：
     ```
 
 对于上述场景的QA，可以基于【**elastic search**】搭建一个简易的知识问答系统。
- 这部分，主要参考http://openkg.cn/tool/elasticsearch-kbqa
+ 这部分，主要参考http://openkg.cn/tool/elasticsearch-kbqa
 
 
 ## CHAT
@@ -182,5 +184,3 @@ http://www.camdial.org/pydial/
 ## reference
 
 [对话页面：charlesXu86 / Chatbot_CN](https://github.com/charlesXu86/Chatbot_CN)
-
-
